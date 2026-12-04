@@ -29,15 +29,23 @@
       <id>gh-pages</id>
       <url>http://gbif.github.io/content-crawler.git/</url>
     </site>
+    <repository>
+      <id>gbif-release</id>
+      <url>https://repository.gbif.org/content/repositories/releases</url>
+    </repository>
+    <snapshotRepository>
+      <id>gbif-deploy</id>
+      <url>https://repository.gbif.org/content/repositories/snapshots</url>
+    </snapshotRepository>
   </distributionManagement>
 
   <properties>
     <jdkLevel>17</jdkLevel>
 
     <!-- GBIF libraries -->
-    <gbif-api.version>2.3.1</gbif-api.version>
-    <gbif-common-ws.version>2.1.1</gbif-common-ws.version>
-    <gbif-registry.version>4.2.6</gbif-registry.version>
+    <gbif-api.version>2.4.30</gbif-api.version>
+    <gbif-common-ws.version>2.1.5</gbif-common-ws.version>
+    <gbif-registry.version>4.2.35</gbif-registry.version>
     <datacite-rest-client.version>2.0.0</datacite-rest-client.version>
 
     <!-- Core libraries -->
